@@ -6,6 +6,10 @@ The course is taught in C. Project statements are in Spanish; code, comments, an
 
 ## Projects
 
+### 2025 / 2026
+- [Stochastic Parrots](https://github.com/aaleta/2026_1_stochastic_parrots)
+- [Doomscrolling](https://github.com/aaleta/2026_2_doomscrolling)
+
 ### 2024 / 2025
 - [Solar System](https://github.com/aaleta/2025_1_solar_system)
 - [Rumba](https://github.com/aaleta/2025_2_rumba)
